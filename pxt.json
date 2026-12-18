@@ -1,0 +1,26 @@
+{
+    "name": "ajtacka-game-tools",
+    "version": "1.0.0",
+    "description": "Ajťácká detektivka – Game Tools: bloky pro detektivní hry (postavy, dialogy, stopy, uzavření případu).",
+    "license": "MIT",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "README.md",
+        "main.ts",
+        "tutorials/mise-01-detektiv.md",
+        "tutorials/mise-02-dialog.md",
+        "tutorials/mise-03-stopy.md",
+        "tutorials/mise-04-skok.md",
+        "tutorials/mise-05-pripad.md",
+        "tutorials/podminky-archiv.md"
+    ],
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj",
+    "testFiles": [
+        "test.ts"
+    ]
+}
